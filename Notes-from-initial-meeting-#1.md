@@ -44,7 +44,7 @@ Need to think about:
 - Security: open up secure channel with transaction switch using TLS (3 way handshake)
 - Logging: must save all actions to a .txt file
 - Do we check pin straight away (another point to interact with transaction switch) or do we only validate pin when doing something critical ie. check balance or withdraw cash 
-
+- How do we deal with transaction on a different network (RBS card trying Santander machine then going through Visa network)
 
 
 
