@@ -45,6 +45,7 @@ Need to think about:
 - Logging: must save all actions to a .txt file
 - Do we check pin straight away (another point to interact with transaction switch) or do we only validate pin when doing something critical ie. check balance or withdraw cash 
 - How do we deal with transaction on a different network, does transaction switch initiate connection with network server when required or is network server always listening
+-Should visa and and mastercard be clients added to network simulation
 
 
 
